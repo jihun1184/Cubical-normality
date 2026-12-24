@@ -21,7 +21,6 @@ authors:
 
 # The manuscript this software accompanies ("A Characterization of
 # Poset-Based Connected Manifolds and Discrete Surfaces via Cubically
-# Normal Pseudomanifolds") is, at the time of this release, submitted to
-# the Journal of Mathematical Imaging and Vision (JMIV) and not yet
-# published. Add a `preferred-citation` block here with the final
-# volume/pages/DOI once it is accepted, rather than before.
+# Normal Pseudomanifolds") is not yet published. Add a
+# `preferred-citation` block here with the final volume/pages/DOI once
+# it is accepted, rather than before.
